@@ -1,0 +1,16 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Data files may contain personal or financial information
+*.jsonl
+
+# Notebook may contain decoded dataset content
+/Decoded .ipynb
